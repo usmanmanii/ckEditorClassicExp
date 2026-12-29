@@ -74,6 +74,8 @@
     "directory": "packages/ckeditor5-build-classic"
   },
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "build": "webpack --mode production",
     "preversion": "npm run build"
   }
